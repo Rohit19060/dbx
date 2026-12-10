@@ -1,13 +1,13 @@
 {
   "repository": "t8y2/dbx",
-  "generatedAt": "2026-12-09T18:02:53.290Z",
-  "stars": 32812,
+  "generatedAt": "2026-12-10T18:02:53.261Z",
+  "stars": 32903,
   "contributors": [
     {
       "login": "t8y2",
       "avatarUrl": "https://avatars.githubusercontent.com/u/77960507?v=4",
       "profileUrl": "https://github.com/t8y2",
-      "commits": 4252,
+      "commits": 4255,
       "mergedPullRequests": 35,
       "firstContributionAt": "2026-04-30T08:14:51Z",
       "latestContributionAt": "2026-10-04T17:13:55Z"
@@ -25,10 +25,10 @@
       "login": "eryajf",
       "avatarUrl": "https://avatars.githubusercontent.com/u/33259379?v=4",
       "profileUrl": "https://github.com/eryajf",
-      "commits": 438,
-      "mergedPullRequests": 433,
+      "commits": 439,
+      "mergedPullRequests": 434,
       "firstContributionAt": "2026-06-08T11:45:45Z",
-      "latestContributionAt": "2026-12-07T01:21:02Z"
+      "latestContributionAt": "2026-12-10T17:17:29Z"
     },
     {
       "login": "ThugKd",
@@ -53,9 +53,9 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/28704977?v=4",
       "profileUrl": "https://github.com/Abeautifulsnow",
       "commits": 199,
-      "mergedPullRequests": 187,
+      "mergedPullRequests": 188,
       "firstContributionAt": "2026-05-06T03:16:57Z",
-      "latestContributionAt": "2026-12-09T16:29:03Z"
+      "latestContributionAt": "2026-12-10T17:47:40Z"
     },
     {
       "login": "q396921921",
@@ -2380,15 +2380,6 @@
       "latestContributionAt": "2026-05-05T09:30:42Z"
     },
     {
-      "login": "2090230619-syq",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/268813423?v=4",
-      "profileUrl": "https://github.com/2090230619-syq",
-      "commits": 1,
-      "mergedPullRequests": 1,
-      "firstContributionAt": "2026-08-06T02:22:08Z",
-      "latestContributionAt": "2026-08-06T04:41:24Z"
-    },
-    {
       "login": "Aaron3S",
       "avatarUrl": "https://avatars.githubusercontent.com/u/34506289?v=4",
       "profileUrl": "https://github.com/Aaron3S",
@@ -3370,6 +3361,15 @@
       "latestContributionAt": "2026-08-19T13:16:13Z"
     },
     {
+      "login": "Mart112358",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/502418?v=4",
+      "profileUrl": "https://github.com/Mart112358",
+      "commits": 1,
+      "mergedPullRequests": 1,
+      "firstContributionAt": "2026-12-02T01:31:47Z",
+      "latestContributionAt": "2026-12-09T22:58:01Z"
+    },
+    {
       "login": "Max29xD",
       "avatarUrl": "https://avatars.githubusercontent.com/u/85517789?v=4",
       "profileUrl": "https://github.com/Max29xD",
@@ -4007,6 +4007,15 @@
       "mergedPullRequests": 1,
       "firstContributionAt": "2026-09-17T15:02:19Z",
       "latestContributionAt": "2026-09-17T17:48:28Z"
+    },
+    {
+      "login": "2090230619-syq",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/268813423?v=4",
+      "profileUrl": "https://github.com/2090230619-syq",
+      "commits": 0,
+      "mergedPullRequests": 1,
+      "firstContributionAt": "2026-08-06T02:22:08Z",
+      "latestContributionAt": "2026-08-06T04:41:24Z"
     },
     {
       "login": "A-noble",
